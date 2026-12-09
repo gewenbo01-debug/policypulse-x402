@@ -1,0 +1,28 @@
+{
+  "name": "policypulse-x402",
+  "version": "1.0.0",
+  "description": "Live Merchant & SaaS Compliance Auditor (Stripe/Paddle/LemonSqueezy readiness, Privacy/Terms/Refund/AI Disclosure, shareable reports, Remote MCP & x402 Base USDC).",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "policypulse-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "saas-compliance",
+    "stripe-onboarding",
+    "paddle-approval",
+    "privacy-policy",
+    "refund-policy",
+    "x402",
+    "mcp"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
