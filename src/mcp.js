@@ -21,8 +21,9 @@ const TOOL_LIST = [
     },
     inputSchema: {
       type: "object",
+      additionalProperties: false,
       properties: {
-        url: { type: "string", description: "Public HTTPS SaaS or product URL to audit" },
+        url: { type: "string", format: "uri", maxLength: 2048, description: "Public HTTPS SaaS or product URL to audit" },
       },
       required: ["url"],
     },
@@ -40,9 +41,10 @@ const TOOL_LIST = [
     },
     inputSchema: {
       type: "object",
+      additionalProperties: false,
       properties: {
-        html: { type: "string", description: "Raw HTML string to inspect" },
-        url: { type: "string", description: "Canonical origin URL (optional)" },
+        html: { type: "string", maxLength: 200000, description: "Raw HTML string to inspect" },
+        url: { type: "string", format: "uri", maxLength: 2048, description: "Canonical origin URL (optional)" },
       },
       required: ["html"],
     },
@@ -60,8 +62,9 @@ const TOOL_LIST = [
     },
     inputSchema: {
       type: "object",
+      additionalProperties: false,
       properties: {
-        url: { type: "string", description: "Public HTTPS URL to deep-audit" },
+        url: { type: "string", format: "uri", maxLength: 2048, description: "Public HTTPS URL to deep-audit" },
       },
       required: ["url"],
     },
