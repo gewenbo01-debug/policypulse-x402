@@ -1,5 +1,7 @@
 # PolicyPulse x402 · SaaS & Merchant Compliance Auditor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-policypulse-x402-edd9fa8a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-policypulse-x402-edd9fa8a)
+
 Audit any live SaaS site or repo for **Stripe, Paddle, and LemonSqueezy** onboarding readiness in 3 seconds: Privacy Policy, Terms of Service, explicit Refund window, business contact email, pricing clarity, GDPR cookie notice, AI output disclaimer, and broken legal links.
 
 ## Links
